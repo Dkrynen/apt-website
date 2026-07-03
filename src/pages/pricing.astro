@@ -1,0 +1,114 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const polarCheckout = 'https://buy.polar.sh/polar_cl_jGkeY1nYS0xdgVGAxdFLn7M0yeovlR9FVtyqY1Mh9HX';
+---
+
+<BaseLayout title="Pricing — APT" description="APT is free and open-source. APT Pro is $3/month for priority support and early access.">
+  <div class="mx-auto max-w-5xl px-4 py-20">
+    <div class="mb-16 text-center">
+      <p class="mb-2 font-mono text-xs text-apt-400">Pricing</p>
+      <h1 class="text-3xl font-bold sm:text-4xl">Simple, transparent pricing</h1>
+      <p class="mt-2 text-sm text-slate-400">Core features are free forever. Pro is for those who want to support the project.</p>
+    </div>
+
+    <div class="mx-auto grid max-w-3xl gap-6 sm:grid-cols-2">
+      <!-- Free -->
+      <div class="flex flex-col rounded-2xl border border-slate-800/60 bg-slate-900/40 p-8 backdrop-blur-sm">
+        <h2 class="font-mono text-base font-semibold">Free</h2>
+        <p class="mt-1 text-sm text-slate-500">For individuals and hobbyists</p>
+        <p class="mt-6">
+          <span class="text-4xl font-bold font-mono">$0</span>
+          <span class="text-slate-600 text-sm">/month</span>
+        </p>
+        <ul class="mt-8 flex-1 space-y-3 text-sm">
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-apt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            LoRA training on your GPU
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-apt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Model merging with multiple adapters
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-apt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Insights dashboard
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-apt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Community support (GitHub)
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-apt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Fully offline-capable
+          </li>
+        </ul>
+        <a href="https://github.com/Dkrynen/model-hub/releases/latest"
+           class="mt-8 block w-full cursor-pointer rounded-xl border border-slate-700 bg-slate-800/50 py-2.5 text-center text-sm font-semibold text-slate-200 transition-all hover:bg-slate-700/50">
+          Download Free
+        </a>
+      </div>
+
+      <!-- Pro -->
+      <div class="relative flex flex-col rounded-2xl border border-slate-800/60 bg-slate-900/40 p-8 backdrop-blur-sm border-apt-500/20 glow-green-sm">
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-apt-500 px-4 py-1 text-xs font-mono font-semibold text-slate-950">
+          Popular
+        </div>
+        <h2 class="font-mono text-base font-semibold">Pro</h2>
+        <p class="mt-1 text-sm text-slate-500">For power users &amp; supporters</p>
+        <p class="mt-6">
+          <span class="text-4xl font-bold font-mono">$3</span>
+          <span class="text-slate-600 text-sm">/month</span>
+        </p>
+        <ul class="mt-8 flex-1 space-y-3 text-sm">
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-apt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Everything in Free
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-apt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            <strong class="text-slate-50">Priority support</strong> (24hr response)
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-apt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            <strong class="text-slate-50">Early access</strong> to new features
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-apt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            <strong class="text-slate-50">Roadmap voting</strong>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-apt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Supports ongoing development
+          </li>
+        </ul>
+        <a href={polarCheckout} target="_blank" rel="noopener noreferrer"
+           class="mt-8 block w-full cursor-pointer rounded-xl bg-apt-500 py-2.5 text-center text-sm font-semibold text-slate-950 transition-all hover:bg-apt-400 glow-green-sm">
+          Subscribe — $3/month
+        </a>
+      </div>
+    </div>
+
+    <!-- ── FAQ ──────────────────────────────────── -->
+    <div class="mx-auto mt-24 max-w-2xl">
+      <h2 class="mb-8 text-center text-2xl font-bold">Billing FAQ</h2>
+      <div class="space-y-6">
+        <div>
+          <h3 class="font-semibold text-slate-50">What payment methods do you accept?</h3>
+          <p class="mt-1 text-sm text-slate-400">Payments are processed by Polar.sh via Stripe Connect Express. All major credit and debit cards are accepted. South African users: Stripe-compatible cards work fine.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-slate-50">Can I cancel anytime?</h3>
+          <p class="mt-1 text-sm text-slate-400">Yes. Cancel from your Polar.sh account at any time. Your Pro features remain active until the end of the billing period — no partial refunds, but no lock-in either.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-slate-50">What happens if my license key expires?</h3>
+          <p class="mt-1 text-sm text-slate-400">You revert to the Free tier. APT continues working with all core features — you just lose priority support and early access. No data loss, no interruption to existing workflows.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-slate-50">I want to support you but can't afford $3/month</h3>
+          <p class="mt-1 text-sm text-slate-400">No problem — APT's core features are free forever. You can also contribute by opening issues, improving docs, or starring the repo on GitHub. Every bit helps.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

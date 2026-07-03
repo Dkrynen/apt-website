@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="FAQ — APT">
+  <div class="mx-auto max-w-3xl px-4 py-12">
+    <div class="prose">
+      <h1>Frequently Asked Questions</h1>
+
+      <h3>What is APT?</h3>
+      <p>APT is a free, open-source desktop application for training and merging LoRA (Low-Rank Adaptation) adapters. It runs entirely on your local machine — no cloud services, no subscriptions required for basic use.</p>
+
+      <h3>Do I need an internet connection?</h3>
+      <p>APT works fully offline after installation. An internet connection is only needed for downloading base models, checking for updates, and optionally syncing with Polar.sh if you have an APT Pro license. Core training and merging functionality works completely offline.</p>
+
+      <h3>What GPUs are supported?</h3>
+      <p>Any NVIDIA GPU with at least 8GB of VRAM and CUDA 12.1+ support. This covers most RTX 30-series and 40-series cards. AMD and Intel GPUs are not currently supported — if this is important to you, let us know on GitHub.</p>
+
+      <h3>What's the difference between Free and Pro?</h3>
+      <p>The free version includes all core features — LoRA training, model merging, and the insights dashboard — with no limits. APT Pro ($3/month) adds <strong>priority support</strong> (response within 24 hours), <strong>early access</strong> to new features, and a <strong>direct influence</strong> on the roadmap through monthly feature polls. All core features remain free and open-source forever.</p>
+
+      <h3>Can I use APT commercially?</h3>
+      <p>Yes. APT is licensed under Apache 2.0, which permits commercial use, modification, and distribution. You can use it to train adapters for your business, create commercial products, or offer services built on APT — no additional license required.</p>
+
+      <h3>How is my data handled?</h3>
+      <p>All training data, models, and adapters stay on your machine. APT does not upload your data anywhere. The only network requests are for update checks (optional, can be disabled) and license validation (Pro only, sends your license key to Polar.sh).</p>
+
+      <h3>What base models are supported?</h3>
+      <p>APT supports any Hugging Face-compatible transformer model, including Llama 2/3, Mistral, Qwen, Gemma, Phi, and many others. Models up to 13B parameters are recommended for 8GB GPUs; larger models require more VRAM.</p>
+
+      <h3>How do I update APT?</h3>
+      <p>APT notifies you when an update is available. You can download the latest version from the GitHub Releases page and install it over your existing installation — settings and data are preserved. For Pro users, updates are prioritized.</p>
+
+      <h3>Is there a macOS or Linux version?</h3>
+      <p>Not yet. APT currently supports Windows only. macOS and Linux builds are in the works — sign up on the website to be notified when they launch.</p>
+
+      <h3>I found a bug. How do I report it?</h3>
+      <p>Open an issue on the <a href="https://github.com/Dkrynen/model-hub/issues" target="_blank">GitHub repository</a>. Include your APT version, GPU model, and steps to reproduce. Pro users get priority triage on reported issues.</p>
+    </div>
+  </div>
+</BaseLayout>

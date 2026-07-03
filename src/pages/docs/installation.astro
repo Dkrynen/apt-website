@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Installation — APT">
+  <div class="mx-auto max-w-3xl px-4 py-12">
+    <div class="prose">
+      <h1>Installation</h1>
+
+      <h2>System Requirements</h2>
+      <ul>
+        <li><strong>OS:</strong> Windows 10 or later (64-bit)</li>
+        <li><strong>GPU:</strong> NVIDIA GPU with 8GB+ VRAM (CUDA 12.1+)</li>
+        <li><strong>RAM:</strong> 16GB system RAM minimum</li>
+        <li><strong>Storage:</strong> 10GB free space (models require additional space)</li>
+        <li><strong>Python:</strong> Not required — APT ships as a standalone installer</li>
+      </ul>
+
+      <h2>Download</h2>
+      <p>
+        Download the latest installer from the
+        <a href="https://github.com/Dkrynen/model-hub/releases/latest" target="_blank">GitHub Releases page</a>.
+        Look for the file named <code>APT-Setup-x.x.x.exe</code>.
+      </p>
+
+      <h2>Install</h2>
+      <ol>
+        <li>Run the downloaded <code>APT-Setup-x.x.x.exe</code> installer</li>
+        <li>Follow the on-screen prompts (default settings are recommended)</li>
+        <li>Launch APT from the Start Menu or desktop shortcut</li>
+      </ol>
+
+      <h2>Verify Installation</h2>
+      <p>Open a terminal and run:</p>
+      <pre><code>apt --version</code></pre>
+      <p>You should see the installed version number. To confirm the CLI is available from any terminal, ensure APT is in your <code>PATH</code> (the installer adds this automatically).</p>
+
+      <h2>Updating</h2>
+      <p>
+        APT checks for updates on launch. When a new version is available, you'll be prompted to download it.
+        You can also check for updates manually from the Settings panel.
+      </p>
+
+      <h2>Troubleshooting</h2>
+      <h3>Installer blocked by Windows Defender</h3>
+      <p>Click "More info" → "Run anyway". The installer is signed and safe. This only happens on first install before Microsoft has seen enough installs to build reputation.</p>
+
+      <h3>CUDA not found</h3>
+      <p>Ensure you have NVIDIA drivers installed (version 545+). APT bundles its own CUDA runtime, so you don't need a separate CUDA toolkit installation.</p>
+
+      <h3>Out of VRAM</h3>
+      <p>Lower the batch size or use a smaller base model. APT's default settings target 8GB VRAM. Models larger than 13B parameters may require 16GB+.</p>
+    </div>
+  </div>
+</BaseLayout>

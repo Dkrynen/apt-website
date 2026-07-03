@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Usage — APT">
+  <div class="mx-auto max-w-3xl px-4 py-12">
+    <div class="prose">
+      <h1>Usage Guide</h1>
+
+      <p>APT provides a desktop GUI and a CLI. Most users start with the GUI, but power users may prefer the terminal for scripting and automation.</p>
+
+      <h2>Quick Start</h2>
+      <p>Launch APT from the Start Menu. You'll see the main dashboard with four tabs: <strong>Train</strong>, <strong>Merge</strong>, <strong>Insights</strong>, and <strong>Settings</strong>.</p>
+
+      <h3>Training a LoRA</h3>
+      <ol>
+        <li>Go to the <strong>Train</strong> tab</li>
+        <li>Select a base model (download one if you haven't yet)</li>
+        <li>Choose a dataset or paste training text</li>
+        <li>Configure hyperparameters (learning rate, rank, epochs)</li>
+        <li>Click <strong>Start Training</strong></li>
+      </ol>
+
+      <p>APT shows real-time loss curves and estimated time remaining. When training completes, the adapter is saved locally and available in the Merge tab.</p>
+
+      <h3>Merging Adapters</h3>
+      <ol>
+        <li>Go to the <strong>Merge</strong> tab</li>
+        <li>Select your base model</li>
+        <li>Add the LoRA adapters you want to merge (drag to reorder)</li>
+        <li>Choose merge weights for each adapter</li>
+        <li>Click <strong>Merge</strong> to produce a unified model file</li>
+      </ol>
+
+      <h2>CLI Reference</h2>
+      <p>APT's CLI is accessible from any terminal after installation.</p>
+
+      <h3><code>apt tune</code></h3>
+      <p>Start a training run from the command line.</p>
+      <pre><code>apt tune --model ./models/llama-3.2-3b --dataset ./data/my-dataset.jsonl \
+  --lr 2e-4 --rank 16 --epochs 3</code></pre>
+
+      <h3><code>apt merge</code></h3>
+      <p>Merge adapters into a base model.</p>
+      <pre><code>apt merge --model ./models/llama-3.2-3b \
+  --adapters ./adapters/style-v1.safetensors:0.8 ./adapters/character.safetensors:0.5 \
+  --output ./merged/model.safetensors</code></pre>
+
+      <h3><code>apt insights</code></h3>
+      <p>Launch the insights dashboard to view training history.</p>
+      <pre><code>apt insights</code></pre>
+
+      <h3><code>apt pro</code></h3>
+      <p>Activate, validate, or deactivate your APT Pro license.</p>
+      <pre><code>apt pro activate &lt;license-key&gt;
+apt pro status
+apt pro deactivate</code></pre>
+
+      <h2>Tips</h2>
+      <ul>
+        <li>Start with a low rank (8-16) and short epochs (1-3) for fast iteration</li>
+        <li>Use APT's built-in dataset viewer to inspect your training data before running</li>
+        <li>Monitor training with the Insights dashboard — compare runs side by side</li>
+        <li>Merge weights between 0.5-1.0 produce the best results; values above 1.0 may cause quality degradation</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>
